@@ -1,4 +1,4 @@
-### [🏠 Project Home](Home)
+### [🏠 Home](Home)
 ***
 
 <details open>
