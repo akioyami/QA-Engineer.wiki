@@ -9,6 +9,6 @@
 * **API Check:** Validating requests during cart operations
 
 ## 📑 Test Artifacts
-* [User Stories]()
+* [User Stories](https://github.com/akioyami/QA-Engineer/wiki/User_Story_opencart)
 * [Test Cases]()
 * [Bug Reports]()
