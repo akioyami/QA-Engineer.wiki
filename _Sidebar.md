@@ -12,5 +12,5 @@
 
 ***
 **Contacts**
-* [LinkedIn](ваш_линк)
-* [Email](mailto:platon.archakov@gmail.com)
+* [LinkedIn](https://www.linkedin.com/in/platon-archakov-714a97370/)
+* [platon.archakov@gmail.com](mailto:platon.archakov@gmail.com)
