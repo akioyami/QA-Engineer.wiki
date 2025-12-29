@@ -1,4 +1,4 @@
-### [Home](Home)
+### [🏠 Home](Home)
 ***
 **Web & Mobile**
 * [[E-commerce Platform X]]
