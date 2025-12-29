@@ -4,7 +4,7 @@ This section demonstrates my ability to validate complex user flows and ensure U
 
 | Project | Platform | Focus | Deliverables |
 | :--- | :--- | :--- | :--- |
-| **[E-commerce Platform X](#)** | Web | Regression / Logs | [Test Cases], [Bug Reports] |
+| **[E-commerce Platform - "opencart"](opencart)** | Web | Regression / Logs | [Test Cases], [Bug Reports] |
 | **[Fitness Tracker App](#)** | Mobile | Usability / UI | [Checklists], [Proxy Logs] |
 
 ### 🔌 API & Backend Integrity
