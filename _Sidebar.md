@@ -5,7 +5,7 @@
 <summary><b>🌐 Web & Mobile Ecosystems</b></summary>
 <p>
 
-* [🛒 E-commerce Platform X](E-commerce-Platform-X)
+* [🛒 E-commerce Platform X](E-Commerce Platfom - "opencart")
 * [🏃 Fitness Tracker App](Fitness-Tracker-App)
 </p>
 </details>
