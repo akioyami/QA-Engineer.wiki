@@ -11,4 +11,4 @@
 ## 📑 Test Artifacts
 * [User Stories](https://github.com/akioyami/QA-Engineer/wiki/User_Story_opencart)
 * [Test Cases](https://github.com/akioyami/QA-Engineer/wiki/Test_Cases_opencart)
-* [Bug Reports]()
+* [Bug Reports](https://github.com/akioyami/QA-Engineer/wiki/Bug_Report_opencart)
