@@ -1,3 +1,4 @@
+> Overall precondition: Website is opened - https://demo.opencart.com/en-gb?route=common/home
 <table>
   <thead>
     <tr style="background-color: #f0f0f0;">
