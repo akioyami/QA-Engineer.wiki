@@ -24,7 +24,7 @@
       <td>Product: "MacBook"</td>
       <td>1. Add product to the cart by pressing "Add to Cart" button</td>
       <td>1. Cart has been updated with a chosen product<br>2. Quantity is set to 1 and the price is correct</td>
-      <td>To be tested</td>
+      <td>Passed</td>
       <td>—</td>
       <td>—</td>
     </tr>
@@ -35,7 +35,7 @@
       <td>Product: "iPhone"</td>
       <td>1. Add product to the cart by pressing "Add to Cart" button</td>
       <td>Pop-up message saying "Success: You have added iPhone to your shopping cart!" has been displayed</td>
-      <td>To be tested</td>
+      <td>Passed</td>
       <td>—</td>
       <td>—</td>
     </tr>
@@ -46,7 +46,7 @@
       <td>Product: "MacBook"</td>
       <td>1. Add product to the cart by pressing "Add to Cart" button</td>
       <td>The cart has been updated without the page being refreshed</td>
-      <td>To be tested</td>
+      <td>Passed</td>
       <td>—</td>
       <td>—</td>
     </tr>
@@ -57,7 +57,7 @@
       <td>Product: "iPhone"</td>
       <td>1. Set product's quantity to "3"<br>2. Set product's quantity to "2"</td>
       <td>Quantity has been successfully updated, and the original price has been multiplied by the chosen quantity</td>
-      <td>To be tested</td>
+      <td>Passed</td>
       <td>—</td>
       <td>—</td>
     </tr>
@@ -71,7 +71,7 @@
       <td>Product: "MacBook"</td>
       <td>1. Set quantity to "-1"<br>2. Set quantity to "-1942"<br>3. Set quantity to "0"</td>
       <td>System prevents adding a negative quantity. Error message is returned. Product is removed if set to 0.</td>
-      <td>To be tested</td>
+      <td>Failed</td>
       <td>—</td>
       <td>—</td>
     </tr>
@@ -82,7 +82,7 @@
       <td>Product: "MacBook"</td>
       <td>1. Set quantity to "asdfawd"<br>2. Set quantity to "@$!%"<br>3. Set quantity to "#$2321"</td>
       <td>System prevents adding an invalid quantity. Error message is returned.</td>
-      <td>To be tested</td>
+      <td>Failed</td>
       <td>—</td>
       <td>—</td>
     </tr>
