@@ -43,7 +43,7 @@
       <td>CRT01-03</td>
       <td>The cart updates immediately without refreshing the page</td>
       <td>1. User is unauthorized<br>2. User is located on the Home/Product page</td>
-      <td>Product: "Canon EOS 5D"</td>
+      <td>Product: "MacBook"</td>
       <td>1. Add product to the cart by pressing "Add to Cart" button</td>
       <td>The cart has been updated without the page being refreshed</td>
       <td>To be tested</td>
@@ -53,8 +53,8 @@
     <tr>
       <td>CRT01-04</td>
       <td>Successful decrease/increase of product quantity in the cart</td>
-      <td>1. User is unauthorized<br>2. User is located on "Shopping Cart" page<br>3. Product is added to the cart</td>
-      <td>Product: "Apple Cinema 30""</td>
+      <td>1. User is unauthorized<br>2. User is located on the "Shopping Cart" page<br>3. Product is added to the cart</td>
+      <td>Product: "iPhone"</td>
       <td>1. Set product's quantity to "3"<br>2. Set product's quantity to "2"</td>
       <td>Quantity has been successfully updated, and the original price has been multiplied by the chosen quantity</td>
       <td>To be tested</td>
@@ -67,7 +67,7 @@
     <tr>
       <td>CRT01-05</td>
       <td>Negative value in the quantity field returns an error</td>
-      <td>1. User is unauthorized<br>2. User is located on "Shopping Cart" page<br>3. Product is added to the cart</td>
+      <td>1. User is unauthorized<br>2. User is located on the "Shopping Cart" page<br>3. Product is added to the cart</td>
       <td>Product: "MacBook"</td>
       <td>1. Set quantity to "-1"<br>2. Set quantity to "-1942"<br>3. Set quantity to "0"</td>
       <td>System prevents adding a negative quantity. Error message is returned. Product is removed if set to 0.</td>
@@ -78,7 +78,7 @@
     <tr>
       <td>CRT01-06</td>
       <td>Quantity field containing invalid value returns an error</td>
-      <td>1. User is unauthorized<br>2. User is located on "Shopping Cart" page<br>3. Product is added to the cart</td>
+      <td>1. User is unauthorized<br>2. User is located on the "Shopping Cart" page<br>3. Product is added to the cart</td>
       <td>Product: "MacBook"</td>
       <td>1. Set quantity to "asdfawd"<br>2. Set quantity to "@$!%"<br>3. Set quantity to "#$2321"</td>
       <td>System prevents adding an invalid quantity. Error message is returned.</td>
