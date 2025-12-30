@@ -1,0 +1,1 @@
+![andre-gomes-snowwalk](https://github.com/user-attachments/assets/bbf7c8b5-fc75-4302-8e57-fc563ff12e70)
