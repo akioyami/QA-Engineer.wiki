@@ -1,1 +1,1 @@
-![andre-gomes-snowwalk](https://github.com/user-attachments/assets/bbf7c8b5-fc75-4302-8e57-fc563ff12e70)
+<img width="628" height="272" alt="image" src="https://github.com/user-attachments/assets/72547283-9919-4e00-bc3f-96e7da36f75a" />
