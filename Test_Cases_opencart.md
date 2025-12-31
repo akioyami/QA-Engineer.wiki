@@ -73,7 +73,7 @@
       <td>System prevents adding a negative quantity. Error message is returned. Product is removed if set to 0.</td>
       <td>Failed</td>
       <td>—</td>
-      <td>—</td>
+      <td><a href="https://github.com/akioyami/QA-Engineer/wiki/Bug_Report_opencart">BCRT01-01</a></td>
     </tr>
     <tr>
       <td>CRT01-06</td>
@@ -84,7 +84,7 @@
       <td>System prevents adding an invalid quantity. Error message is returned.</td>
       <td>Failed</td>
       <td>—</td>
-      <td>—</td>
+      <td><a href="https://github.com/akioyami/QA-Engineer/wiki/Bug_Report_opencart">BCRT01-02</a></td>
     </tr>
   </tbody>
 </table>
