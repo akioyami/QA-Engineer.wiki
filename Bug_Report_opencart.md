@@ -17,7 +17,6 @@
   </thead>
   <tbody>
     <tr style="background-color: #fce4ec; font-weight: bold;">
-      <td colspan="12" style="padding: 10px;">Module: Shopping Cart - Validation Defects</td>
     </tr>
     <tr>
       <td>BCRT01-01</td>
