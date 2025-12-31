@@ -69,7 +69,7 @@
       <td>Negative value in the quantity field returns an error</td>
       <td>1. User is unauthorized<br>2. User is located on the "Shopping Cart" page<br>3. Product is added to the cart</td>
       <td>Product: "MacBook"</td>
-      <td>1. Set quantity to "-1"<br>2. Set quantity to "-1942"<br>3. Set quantity to "0"</td>
+      <td>1. Set quantity to a boundary negative number ("-1") <br>2. Set quantity to a random negative number ("-1942") <br>3. Set quantity to "0"</td>
       <td>System prevents adding a negative quantity. Error message is returned. Product is removed if set to 0.</td>
       <td>Failed</td>
       <td>—</td>
