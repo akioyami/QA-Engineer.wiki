@@ -55,3 +55,4 @@
 [Video](https://github.com/user-attachments/assets/9193477a-b754-4e5e-822b-848ff3de45ad)
 ### BCRT01-01:
 [Logs](https://github.com/user-attachments/files/24393695/InvalidBug.log) <br>
+[Video](https://github.com/user-attachments/assets/5dd84aae-78dd-4c8e-831a-69f51598453e)
