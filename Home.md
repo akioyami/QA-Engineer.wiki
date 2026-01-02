@@ -5,7 +5,7 @@ This section demonstrates my ability to validate complex user flows and ensure U
 | Project | Platform | Focus | Deliverables |
 | :--- | :--- | :--- | :--- |
 | **[E-commerce Platform - "opencart"](opencart)** | Web | Regression / Logs | [Test Cases], [Bug Reports] |
-| **[Fitness Tracker App](#)** | Mobile | Usability / UI | [Checklists], [Proxy Logs] |
+| **[NULL](#)** | Mobile | Usability / UI | [Checklists], [Proxy Logs] |
 
 ### 🔌 API & Backend Integrity
 > Protocol compliance, data consistency, and system-to-system communication.
@@ -13,5 +13,5 @@ Here I showcase my skills in testing "under the hood" — validating RESTful ser
 
 | Project | Type | Tools | Deliverables |
 | :--- | :--- | :--- | :--- |
-| **[Payment Gateway API](#)** | REST | Postman / SQL | [Collections], [Query Scripts] |
-| **[Auth Service](#)** | Backend | Swagger / Docker | [API Docs], [Validation Reports] |
+| **[NULL](#)** | REST | Postman / SQL | [Collections], [Query Scripts] |
+| **[NULL](#)** | Backend | Swagger / Docker | [API Docs], [Validation Reports] |
