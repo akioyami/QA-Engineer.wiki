@@ -6,7 +6,7 @@
 <p>
 
 * [🛒 E-commerce Platform - "opencart"](opencart)
-* [🏃 Fitness Tracker App](Fitness-Tracker-App)
+* [NULL](Fitness-Tracker-App)
 </p>
 </details>
 
@@ -14,8 +14,8 @@
 <summary><b>🔌 API & Backend Integrity</b></summary>
 <p>
 
-* [💳 Payment Gateway API](Payment-Gateway-API)
-* [🔐 Auth Service](Auth-Service)
+* [NULL](Payment-Gateway-API)
+* [NULL](Auth-Service)
 </p>
 </details>
 
